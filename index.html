@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RADIOLOGY QUEST – The Imaging Detective · APX XPLAIN</title>
+  <meta name="description" content="Game edukasi radiologi APX XPLAIN: belajar X-Ray, CT, MRI, dan USG dengan gambar asli berlisensi terbuka.">
+  <meta name="theme-color" content="#0A1A3F">
+  <!-- Preview saat link dibagikan (WhatsApp, Telegram, IG, X). Setelah online, ganti og:image & og:url dengan alamat lengkap (https://...). -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RADIOLOGY QUEST – The Imaging Detective">
+  <meta property="og:description" content="Game edukasi radiologi APX XPLAIN: temukan anatomi, kenali temuan, dan pilih modalitas dengan gambar X-Ray, CT, MRI, dan USG asli.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231F6BFF'/%3E%3Ccircle cx='11' cy='11' r='5.5' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M15 15l4 4' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Radiology Quest – beranda">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/><path d="M11 7.5v7M7.5 11h7" stroke-width="1.6"/></svg></span>
+      <span class="brand-text"><small>APX XPLAIN</small><b>RADIOLOGY QUEST</b></span>
+    </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#/" data-r="home">Misi</a>
+      <a href="#/learn" data-r="learn">Materi</a>
+      <a href="#/atlas" data-r="atlas">Atlas</a>
+      <a href="#/progress" data-r="progress">Progres</a>
+      <a href="#/credits" data-r="credits">Kredit</a>
+    </nav>
+    <div class="player-chip">
+      <span class="lvl-badge" id="lvl">LV 1</span>
+      <div class="xpbar"><div class="rank" id="rank">Observer</div><div class="meter"><i id="xpfill"></i></div></div>
+      <button class="menu-btn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <noscript>RADIOLOGY QUEST membutuhkan JavaScript.</noscript>
+  </main>
+
+  <footer class="site">
+    RADIOLOGY QUEST · bagian dari <b>APX XPLAIN</b> · konten edukasi nonkomersial, bukan pengganti penilaian klinis.<br>
+    Gambar: Wikimedia Commons (CC0 / Public Domain / CC BY / CC BY-SA). Lihat <a href="#/credits">Kredit</a>.
+  </footer>
+
+  <!-- Data (file .js agar bisa dibuka langsung dari file:// tanpa server) -->
+  <script src="js/data/images.js"></script>
+  <script src="js/data/annotations.js"></script>
+  <script src="js/data/questions.js"></script>
+  <script src="js/data/lessons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

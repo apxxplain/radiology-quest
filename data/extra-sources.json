@@ -1,0 +1,46 @@
+{
+  "_comment": "Gambar dari sumber selain Wikimedia Commons. Dibaca oleh tools/build-images.mjs. Lisensi diperiksa 2026-12-10: OpenNeuro via GraphQL API (License: CC0) + kebijakan umum OpenNeuro; TCIA via NBIA API (LicenseName per seri) + file LICENSE di paket unduhan. Kutipan dari DOI (doi.org content negotiation).",
+  "datasets": {
+    "openneuro-ds000030": {
+      "source": "OpenNeuro",
+      "title": "UCLA Consortium for Neuropsychiatric Phenomics LA5c Study (ds000030 v1.0.0), sub-10159 T1w",
+      "sourcePage": "https://openneuro.org/datasets/ds000030/versions/1.0.0",
+      "originalUrl": "https://s3.amazonaws.com/openneuro.org/ds000030/sub-10159/anat/sub-10159_T1w.nii.gz",
+      "author": "Bilder R, Poldrack R, Cannon T, London E, Freimer N, Congdon E, Karlsgodt K, Sabb F",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "citation": "Bilder, R, Poldrack, R, Cannon, T, London, E, Freimer, N, Congdon, E, Karlsgodt, K, & Sabb, F. (2020). UCLA Consortium for Neuropsychiatric Phenomics LA5c Study [Dataset]. OpenNeuro. https://doi.org/10.18112/openneuro.ds000030.v1.0.0. Lihat juga Poldrack et al. (2016), Scientific Data, https://www.nature.com/articles/sdata2016110",
+      "process": "Irisan diambil dari volume MRI T1 3D (MPRAGE, Siemens Trio 3 T) dengan tools/slice-nifti.mjs: diorientasikan ke konvensi radiologi, window intensitas persentil 1–99,95, diperbesar (bilinear) dan dipotong. Data asli sudah di-deface oleh penyedia (FreeSurfer mri_deface); bagian hitam di area wajah adalah hasil defacing, bukan kelainan.",
+      "description": "Subjek kontrol sehat, perempuan 30 tahun (participants.tsv: CONTROL)."
+    },
+    "tcia-pancreas-ct": {
+      "source": "The Cancer Imaging Archive (TCIA)",
+      "title": "Pancreas-CT (Version 2), PANCREAS_0080",
+      "sourcePage": "https://doi.org/10.7937/K9/TCIA.2016.tNB1kqBU",
+      "originalUrl": "https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.826.0.1.3680043.2.1125.1.41202274843063370955090296887703130",
+      "author": "Roth H, Farag A, Turkbey EB, Lu L, Liu J, Summers RM",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "citation": "Roth, H., Farag, A., Turkbey, E. B., Lu, L., Liu, J., & Summers, R. M. (2016). Data From Pancreas-CT (Version 2) [Dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/K9/TCIA.2016.tNB1kqBU",
+      "process": "Irisan aksial diambil dari seri DICOM CT abdomen berkontras dengan tools/slice-dicom.mjs: window abdomen (L40 W400), diperbesar (bilinear), dan dipotong (meja CT dibuang). Tag identitas DICOM tidak disalin; PNG hanya berisi piksel.",
+      "description": "Koleksi Pancreas-CT berisi CT abdomen berkontras dari donor ginjal sehat dan pasien tanpa kelainan pankreas mayor maupun lesi abdomen mayor (NIH Clinical Center)."
+    }
+  },
+  "images": [
+    { "id": "mrb-06", "dataset": "openneuro-ds000030", "file": "assets/radiology/mri/brain/mrb-06.png", "originalSize": [864, 1021],
+      "caseName": "MRI otak T1 aksial normal (setinggi ventrikel lateral)", "modality": "MRI", "region": "Kepala", "anatomy": "Ventrikel lateral, nukleus kaudatus, putamen, talamus, korpus kalosum", "projection": "T1 aksial (MPRAGE 3D)", "category": "Normal", "difficulty": 2,
+      "finding": "MRI otak T1 aksial setinggi kornu frontal dan atrium ventrikel lateral pada subjek sehat. Pada T1, substansia alba lebih terang daripada substansia grisea dan CSF tampak gelap." },
+    { "id": "mrb-07", "dataset": "openneuro-ds000030", "file": "assets/radiology/mri/brain/mrb-07.png", "originalSize": [840, 720],
+      "caseName": "MRI otak T1 sagital midline normal", "modality": "MRI", "region": "Kepala", "anatomy": "Korpus kalosum, batang otak (pons, medula), serebelum", "projection": "T1 sagital (MPRAGE 3D)", "category": "Normal", "difficulty": 1,
+      "finding": "MRI otak T1 sagital di garis tengah pada subjek sehat: korpus kalosum (genu, korpus, splenium), pons, medula oblongata, dan serebelum. Area wajah sudah dihapus (defacing) oleh penyedia data untuk menjaga privasi." },
+    { "id": "mrb-08", "dataset": "openneuro-ds000030", "file": "assets/radiology/mri/brain/mrb-08.png", "originalSize": [864, 720],
+      "caseName": "MRI otak T1 koronal normal (setinggi ventrikel ketiga)", "modality": "MRI", "region": "Kepala", "anatomy": "Ventrikel lateral & ketiga, lobus temporal, hipokampus, pons", "projection": "T1 koronal (MPRAGE 3D)", "category": "Normal", "difficulty": 2,
+      "finding": "MRI otak T1 koronal setinggi ventrikel ketiga pada subjek sehat. Kanan pasien tampil di kiri gambar." },
+    { "id": "cta-06", "dataset": "tcia-pancreas-ct", "file": "assets/radiology/ct/abdomen/cta-06.png", "originalSize": [992, 848],
+      "caseName": "CT abdomen atas berkontras normal (setinggi lien)", "modality": "CT", "region": "Abdomen", "anatomy": "Hepar, lambung, lien, aorta, vertebra, basal paru", "projection": "Aksial, kontras IV + oral", "category": "Normal", "difficulty": 1,
+      "finding": "CT abdomen atas berkontras: hepar, lambung berisi kontras oral dan udara, lien, aorta, serta basal kedua paru di resesus kostofrenikus posterior." },
+    { "id": "cta-07", "dataset": "tcia-pancreas-ct", "file": "assets/radiology/ct/abdomen/cta-07.png", "originalSize": [992, 848],
+      "caseName": "CT abdomen berkontras normal (setinggi ginjal)", "modality": "CT", "region": "Abdomen", "anatomy": "Ginjal, kandung empedu, pankreas, aorta, usus halus, vertebra", "projection": "Aksial, kontras IV + oral", "category": "Normal", "difficulty": 2,
+      "finding": "CT abdomen berkontras setinggi hilus ginjal: kedua ginjal menyangat kontras (fase korteks–medula), kandung empedu hipodens berisi cairan, pankreas, aorta, dan lengkung usus halus berisi kontras oral." }
+  ]
+}

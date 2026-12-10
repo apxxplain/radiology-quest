@@ -1,0 +1,952 @@
+[
+ {
+  "id": "cxr-01",
+  "file": "assets/radiology/xray/chest/cxr-01.jpg",
+  "title": "File:Normal posteroanterior (PA) chest radiograph (X-ray).jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Normal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1929,
+   2207
+  ],
+  "servedWidth": 1600,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström",
+  "credit": "Own work",
+  "description": "Posteroanterior chest radiograph (\"X-ray\") taken of a 21 year old woman who presented with pain on the left side of her thorax after colliding with another player during a soccer game. It shows a normal chest without any signs of injury. Dx and Sin stand for \"right\" and \"left\" respectively.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-02",
+  "file": "assets/radiology/xray/chest/cxr-02.jpg",
+  "title": "File:Normal lateral chest radiograph (X-ray).jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_radiograph_(X-ray).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Normal_lateral_chest_radiograph_%28X-ray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1769,
+   2453
+  ],
+  "servedWidth": 1600,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström",
+  "credit": "Own work",
+  "description": "Lateral chest radiograph (\"X-ray\") taken of a 21 year old woman who presented with pain on the left side of her thorax after colliding with another player during a soccer game. It shows a normal chest without any signs of injury.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-03",
+  "file": "assets/radiology/xray/chest/cxr-03.jpg",
+  "title": "File:Normal lateral chest x-ray.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Normal_lateral_chest_x-ray.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Normal_lateral_chest_x-ray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   2304,
+   3072
+  ],
+  "servedWidth": 1600,
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "description": "Normal lateral chest xray",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-04",
+  "file": "assets/radiology/xray/chest/cxr-04.jpg",
+  "title": "File:Normal neonatal chest x-ray.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Normal_neonatal_chest_x-ray.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Normal_neonatal_chest_x-ray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   714,
+   644
+  ],
+  "servedWidth": 714,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Cerevisae",
+  "credit": "Own work",
+  "description": "Normal neonatal chest x-ray at six days of life. There is no sail sign, wave sign, or notch sign to suggest thymus enlargement. The left clavicle and scapula are elevated due to the elevated left shoulder. The elevated left clavicle should NOT be reported as a neonatal clavicular dislocation.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-05",
+  "file": "assets/radiology/xray/chest/cxr-05.jpg",
+  "title": "File:Normal chest radiograph which is under-inspired and is rotated.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Normal_chest_radiograph_which_is_under-inspired_and_is_rotated.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Normal_chest_radiograph_which_is_under-inspired_and_is_rotated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   4608,
+   3456
+  ],
+  "servedWidth": 1600,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Cerevisae",
+  "credit": "Own work",
+  "description": "80 year old male came for chest X-ray screening. Normal chest radiograph which is underinspired and is rotated. The entire radiograph image is grainy. The chest X-ray is rotated (the spinous process of the thoracic vertebra is not equidistant between the medial ends of clavicles). The lungs are underinspired (the 7th anterior rib should intersect the right diaphragm instead of 5th anterior rib). Apparent cardiomegaly and the prominent aortic knuckle can be due to the under-inspiration and rotation of the chest radiograph.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-06",
+  "file": "assets/radiology/xray/chest/cxr-06.jpg",
+  "title": "File:X-ray subtle pneumothorax in inspiration.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_subtle_pneumothorax_in_inspiration.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/X-ray_subtle_pneumothorax_in_inspiration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1593,
+   1749
+  ],
+  "servedWidth": 1593,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström",
+  "credit": "Own work",
+  "description": "edit Anteroposterior, inspired.Original image. Lateral, inspired.Original image. Anteroposterior, expired. These are two X-rays taken at the same time of a 31 year old woman who had a port inserted for chemotherapy against breast cancer (hence, both breasts have been surgically removed). During inspiration, only subtle pneumothorax is seen in the apical part of the left thoracic cavity. It can practically be diagnosed only by the absence of vascularity in the most apical lung segment. It is seen more clearly posteriorly on lateral X-ray. During expiration, the pneumothorax takes up approximately 50% of the cavity.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-07",
+  "file": "assets/radiology/xray/chest/cxr-07.png",
+  "title": "File:Effusionhalf.PNG",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Effusionhalf.PNG",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Effusionhalf.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1030,
+   871
+  ],
+  "servedWidth": 1030,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "description": "A large left sided pleural effusion as seen on an upright chest X-ray",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-08",
+  "file": "assets/radiology/xray/chest/cxr-08.jpg",
+  "title": "File:RLL pneumoniaM.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:RLL_pneumoniaM.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/RLL_pneumoniaM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   3072,
+   2304
+  ],
+  "servedWidth": 1600,
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "description": "AP CXR showing right lower lobe pneumonia.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-09",
+  "file": "assets/radiology/xray/chest/cxr-09.jpg",
+  "title": "File:Chest radiograph of a lung with Kerley B lines.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Chest_radiograph_of_a_lung_with_Kerley_B_lines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1222,
+   1097
+  ],
+  "servedWidth": 1222,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström",
+  "credit": "Own work",
+  "description": "edit Chest radiograph of an 83 year old man with previous coronary artery bypass surgery and multiple percutaneous coronary interventions, now presenting with labored breathing. It shows distinct Kerley B lines, as well as an enlarged heart, somewhat dilated pulmonary blood vessels and minor pleural effusion as seen for example in the right horizontal fissure. Yet, there is no obvious lung edema. Overall, this indicated intermediate severity (stage II) congestive heart failure.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ul-01",
+  "file": "assets/radiology/xray/upper-limb/ul-01.jpg",
+  "title": "File:X-ray of normal hand by dorsoplantar projection.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/X-ray_of_normal_hand_by_dorsoplantar_projection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1466,
+   2082
+  ],
+  "servedWidth": 1466,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work (self-exam)",
+  "description": "edit X-ray on the left side of a 31 year old male, showing normal anatomy and no injuries. Taken at Uddevalla Hospital.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ul-02",
+  "file": "assets/radiology/xray/upper-limb/ul-02.jpg",
+  "title": "File:X-ray of normal wrist by dorsoplantar projection (crop).jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_wrist_by_dorsoplantar_projection_(crop).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/X-ray_of_normal_wrist_by_dorsoplantar_projection_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   690,
+   980
+  ],
+  "servedWidth": 690,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work (self-exam)",
+  "description": "edit X-ray on the left side of a 31 year old male, showing normal anatomy and no injuries. Taken at Uddevalla Hospital.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ul-03",
+  "file": "assets/radiology/xray/upper-limb/ul-03.jpg",
+  "title": "File:X-ray of normal elbow by lateral projection.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_elbow_by_lateral_projection.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/X-ray_of_normal_elbow_by_lateral_projection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1086,
+   1103
+  ],
+  "servedWidth": 1086,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work (self-exam)",
+  "description": "edit X-ray on the left side of a 31 year old male, showing normal anatomy and no injuries. Taken at Uddevalla Hospital.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ul-04",
+  "file": "assets/radiology/xray/upper-limb/ul-04.jpg",
+  "title": "File:Anteroposterior glenoid (Grashey view) X-ray of a normal shoulder.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Anteroposterior_glenoid_(Grashey_view)_X-ray_of_a_normal_shoulder.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Anteroposterior_glenoid_%28Grashey_view%29_X-ray_of_a_normal_shoulder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1193,
+   1800
+  ],
+  "servedWidth": 1193,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström",
+  "credit": "Own work",
+  "description": "Anteroposterior glenoid (\"Grashey view\") projectional radiograph (\"X-ray\") of the right shoulder of a 31 year old man with recurrent shoulder dislocation. It shows no skeletal or soft tissue abnormalities (the malfunctioning rotator cuff is not seen).",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ul-05",
+  "file": "assets/radiology/xray/upper-limb/ul-05.jpg",
+  "title": "File:Displaced distal radius fracture.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Displaced_distal_radius_fracture.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Displaced_distal_radius_fracture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1494,
+   1513
+  ],
+  "servedWidth": 1494,
+  "license": "Public domain",
+  "licenseUrl": null,
+  "author": "Curtishand",
+  "credit": "Own work",
+  "description": "X-ray of a displaced intra-articular distal radius fracture in an external fixator",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ll-01",
+  "file": "assets/radiology/xray/lower-limb/ll-01.jpg",
+  "title": "File:X-ray of a normal knee by anteroposterior projection.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/X-ray_of_a_normal_knee_by_anteroposterior_projection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1067,
+   1913
+  ],
+  "servedWidth": 1067,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work (self-exam)",
+  "description": "X-ray of the right knee of a 31 year old male, by anteroposterior projection, showing normal anatomy and no injuries. Taken at Uddevalla Hospital.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ll-02",
+  "file": "assets/radiology/xray/lower-limb/ll-02.jpg",
+  "title": "File:X-ray of a normal knee by lateral projection.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_of_a_normal_knee_by_lateral_projection.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/X-ray_of_a_normal_knee_by_lateral_projection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1133,
+   1939
+  ],
+  "servedWidth": 1133,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work (self-exam)",
+  "description": "X-ray of the right knee of a 31 year old male, by lateral projection, showing no injuries. There's a minimal osteophyte at the superior rim of the patellofemoral joint, otherwise there is normal anatomy. Taken at Uddevalla Hospital.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ll-03",
+  "file": "assets/radiology/xray/lower-limb/ll-03.jpg",
+  "title": "File:X-ray of normal right foot by dorsoplantar projection.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1061,
+   2431
+  ],
+  "servedWidth": 1061,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work (self-exam)",
+  "description": "X-ray (projectional radiograph) of a normal right foot of a 31 year old male, by dorsoplantar projection.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ll-04",
+  "file": "assets/radiology/xray/lower-limb/ll-04.png",
+  "title": "File:Spiral fracture of the tibia.PNG",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Spiral_fracture_of_the_tibia.PNG",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Spiral_fracture_of_the_tibia.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   993,
+   973
+  ],
+  "servedWidth": 993,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "description": "Spiral fracture of the tibia.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ll-05",
+  "file": "assets/radiology/xray/lower-limb/ll-05.jpg",
+  "title": "File:X-ray of idiopathic avascular necrosis of the femoral head - Anteroposterior.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Anteroposterior.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/X-ray_of_idiopathic_avascular_necrosis_of_the_femoral_head_-_Anteroposterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1151,
+   1085
+  ],
+  "servedWidth": 1151,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
+  "credit": "Own work",
+  "description": "edit X-ray of the hip of a 51 year old nurse with idiopathic avascular necrosis of the left femoral head. Pre-operative Anteroposterior image of pelvis. Also visible:- IUD with progesterone, justaposed to an extracorporeal object- Selveral pelvic phleboliths- Side markings: - Dx = dexter = right side of patient - Sin = sinister = left side- Calibration ball marker Anteroposterior detail, showing cyst-like radiolucencies and irregular surface of the femoral head, indicating avascular necrosis. Lateral Cropped image of normal contralateral hip After hip replacement Anteroposterior image of pelvis Anteroposterior image. Focal postoperative radiolucent emphysematous spots are visible. Lateral image. Surgical staples are projected.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ctb-01",
+  "file": "assets/radiology/ct/brain/ctb-01.png",
+  "title": "File:CT of a normal brain, axial 21.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_brain,_axial_21.png",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/CT_of_a_normal_brain%2C_axial_21.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   646,
+   468
+  ],
+  "servedWidth": 646,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
+  "credit": "Own work",
+  "description": "edit Computed tomography of the head, without intravenous contrast, here presented in the axial plane with 4 mm slice thickness. It shows normal anatomy, with no injuries. The subject is an 18 year old male who had blunt trauma to the head after a 25 m long jump during motocross.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ctb-02",
+  "file": "assets/radiology/ct/brain/ctb-02.jpg",
+  "title": "File:Trauma subdural.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Trauma_subdural.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Trauma_subdural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1159,
+   1415
+  ],
+  "servedWidth": 1159,
+  "license": "Public domain",
+  "licenseUrl": null,
+  "author": "Glitzy queen00 at English Wikipedia",
+  "credit": "Transferred from en.wikipedia to Commons.",
+  "description": "This CT scan is an example of Subdural haemorrhage caused by trauma.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ctb-03",
+  "file": "assets/radiology/ct/brain/ctb-03.jpg",
+  "title": "File:Traumatic acute epidual hematoma.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Traumatic_acute_epidual_hematoma.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Traumatic_acute_epidual_hematoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   380,
+   500
+  ],
+  "servedWidth": 380,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Jpogi",
+  "credit": "Own work",
+  "description": "non-contrast CT scan of an acute epidural hematoma, right fronto-temporal area, due to trauma",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ctb-04",
+  "file": "assets/radiology/ct/brain/ctb-04.jpg",
+  "title": "File:Intracerebral hemorrage (CT scan).jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Intracerebral_hemorrage_(CT_scan).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Intracerebral_hemorrage_%28CT_scan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1200,
+   1484
+  ],
+  "servedWidth": 1200,
+  "license": "Public domain",
+  "licenseUrl": null,
+  "author": "Glitzy queen00 at English Wikipedia",
+  "credit": "http://en.wikipedia.org/wiki/Image:Intracerebral_heamorrage_2.jpg",
+  "description": "This image shows an Intracerebral and Intraventricular haemorrhage of a young woman. The woman was one week post partum, with no known trauma involved.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cta-04",
+  "file": "assets/radiology/ct/abdomen/cta-04.jpg",
+  "title": "File:Subhepatische Appendicitis 45M - CT coronar - 001.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Subhepatische_Appendicitis_45M_-_CT_coronar_-_001.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Subhepatische_Appendicitis_45M_-_CT_coronar_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1595,
+   545
+  ],
+  "servedWidth": 1595,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Hellerhoff",
+  "credit": "Own work",
+  "description": "Subhepatische Appendicitis in der Low-Dose-CT. Die Untersuchung wurde nativ mit geringer Dosis durchgeführt, da klinisch primär der Verdacht auf eine Urolithiasis rechts bestand. Appendicitis operativ bestätigt.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cta-05",
+  "file": "assets/radiology/ct/abdomen/cta-05.jpg",
+  "title": "File:MultipleLiverMets2008.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:MultipleLiverMets2008.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/MultipleLiverMets2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   3072,
+   2304
+  ],
+  "servedWidth": 1600,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "description": "Multiple liver metastases.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrb-01",
+  "file": "assets/radiology/mri/brain/mrb-01.jpg",
+  "title": "File:MRI Brain T2 Cor (7).jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Cor_(7).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/MRI_Brain_T2_Cor_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1080,
+   1080
+  ],
+  "servedWidth": 1080,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "511KeV",
+  "credit": "Own work",
+  "description": "MRI Brain T2 Coronal",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrb-02",
+  "file": "assets/radiology/mri/brain/mrb-02.png",
+  "title": "File:MSMRI.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:MSMRI.png",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/MSMRI.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   756,
+   942
+  ],
+  "servedWidth": 756,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "description": "Multiple sclerosis as see on MRI",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrb-03",
+  "file": "assets/radiology/mri/brain/mrb-03.jpg",
+  "title": "File:Glioblastoma multiforme - MRT T1KM ax.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Glioblastoma_multiforme_-_MRT_T1KM_ax.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Glioblastoma_multiforme_-_MRT_T1KM_ax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   526,
+   555
+  ],
+  "servedWidth": 526,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Hellerhoff",
+  "credit": "Own work",
+  "description": "Glioblastoma multiforme - MRT T1 axial mit Kontrastmittel. Histologie bioptisch gesichert.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrb-04",
+  "file": "assets/radiology/mri/brain/mrb-04.jpg",
+  "title": "File:Glioblastoma multiforme - MRT T2 ax.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Glioblastoma_multiforme_-_MRT_T2_ax.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Glioblastoma_multiforme_-_MRT_T2_ax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   508,
+   547
+  ],
+  "servedWidth": 508,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Hellerhoff",
+  "credit": "Own work",
+  "description": "Glioblastoma multiforme - MRT T2 axial. Histologie bioptisch gesichert.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrb-05",
+  "file": "assets/radiology/mri/brain/mrb-05.jpg",
+  "title": "File:Falxmeningeom MRT T1 mit Kontrastmittel.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Falxmeningeom_MRT_T1_mit_Kontrastmittel.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Falxmeningeom_MRT_T1_mit_Kontrastmittel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   796,
+   944
+  ],
+  "servedWidth": 796,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Hellerhoff",
+  "credit": "Own work",
+  "description": "Falx meningioma takes up contrast on T1-weighted contrast enhanced MRI.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrs-01",
+  "file": "assets/radiology/mri/spine/mrs-01.jpg",
+  "title": "File:Lumbar MRI t2-tse-rst-sagittal 07.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Lumbar_MRI_t2-tse-rst-sagittal_07.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Lumbar_MRI_t2-tse-rst-sagittal_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   799,
+   937
+  ],
+  "servedWidth": 799,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Stillwaterising",
+  "credit": "Own work",
+  "description": "MRI of lumbar spine T2-weighted. Part of series of 12",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrs-02",
+  "file": "assets/radiology/mri/spine/mrs-02.png",
+  "title": "File:Hernie discale L4 L5.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Hernie_discale_L4_L5.png",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hernie_discale_L4_L5.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   688,
+   1049
+  ],
+  "servedWidth": 688,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Miguel Tremblay",
+  "credit": "Own work",
+  "description": "LUMBAR SPINE MRI Indication Left lower back pain. Technique Sequence in T1 and T2 Dixon sagittal slices and a 3D T2 sequence in axial slices. Result No vertebral compression. No posterior wall recoil. Medullary cone terminates normally opposite T12-L1, with normal morphology. Normal lumbar canal dimensions. Normal morphology of posterior joints. At L1-L2, L2-L3 and L3-L4 levels Minimal disc protrusion overall, with no focal protrusion or root impingement. The lateral foramen are free. At L4-L5 Global disc overhang with left paramedian focal protrusion in conflict with the emergence of the dural sheath of the left L5 root. The lateral foramen are free. At L5-S1' Global disc overhang predominantly right paramedian, with no obvious radicular impingement. The lateral foramen are free. Conclusion This examination revealed a herniated left paramedian disc in the L4-L5 level, with apparent emergence of the dural sheath of the left L5 root",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrs-03",
+  "file": "assets/radiology/mri/spine/mrs-03.jpg",
+  "title": "File:SAGITTAL-FRFSE-T2 MRI.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:SAGITTAL-FRFSE-T2_MRI.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/SAGITTAL-FRFSE-T2_MRI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1024,
+   1024
+  ],
+  "servedWidth": 1024,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Ptrump16",
+  "credit": "Own work",
+  "description": "MRI lumbar spine with degeneration, pre-hemilaminectomy L4-5 (sagittal T2 FRFSE) Device: GE Signa Excite 1.5T",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrs-04",
+  "file": "assets/radiology/mri/spine/mrs-04.jpg",
+  "title": "File:Cervical Spine MRI showing disc herniation.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Cervical_Spine_MRI_showing_disc_herniation.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Cervical_Spine_MRI_showing_disc_herniation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   960,
+   892
+  ],
+  "servedWidth": 960,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Stillwaterising",
+  "credit": "Own work",
+  "description": "T1 weighted sagittal cervical spine MRI showing degenerative disc disease, osteophytes, and osteoarthritis of C4-C5",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "usa-01",
+  "file": "assets/radiology/ultrasound/abdomen/usa-01.jpg",
+  "title": "File:Ultrasonography of a normal liver.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_a_normal_liver.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Ultrasonography_of_a_normal_liver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   794,
+   585
+  ],
+  "servedWidth": 794,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström",
+  "credit": "Own work",
+  "description": "Abdominal ultrasonography of a normal liver of a 31-year old man. It is in a sagittal plane in the midclavicular line.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "usa-02",
+  "file": "assets/radiology/ultrasound/abdomen/usa-02.jpg",
+  "title": "File:Normal adult kidney.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Normal_adult_kidney.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Normal_adult_kidney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1007,
+   681
+  ],
+  "servedWidth": 1007,
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "Kristoffer Lindskov Hansen, Michael Bachmann Nielsen and Caroline Ewertsen",
+  "credit": "(2015). \"Ultrasonography of the Kidney: A Pictorial Review\". Diagnostics 6 (1): 2. DOI:10.3390/diagnostics6010002. ISSN 2075-4418. (CC-BY 4.0)",
+  "description": "Normal adult kidney. Measurement of kidney length on the US image is illustrated by ‘+’ and a dashed line. * Column of Bertin; ** pyramid; *** cortex; **** sinus. For context, see en:Renal ultrasonography",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "usa-03",
+  "file": "assets/radiology/ultrasound/abdomen/usa-03.png",
+  "title": "File:Gallstones.PNG",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Gallstones.PNG",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Gallstones.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   420,
+   364
+  ],
+  "servedWidth": 420,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "James Heilman, MD",
+  "credit": "Own work",
+  "description": "A 1.9 cm gallstone impacted in the neck of the gallbladder and leading to cholecystitis. Note the 4 mm gall bladder wall thickening.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "usa-04",
+  "file": "assets/radiology/ultrasound/abdomen/usa-04.jpg",
+  "title": "File:Ultrasonography of hydronephrosis with dilated anechoic pelvis and calyces, along with cortical atrophy.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_hydronephrosis_with_dilated_anechoic_pelvis_and_calyces,_along_with_cortical_atrophy.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ultrasonography_of_hydronephrosis_with_dilated_anechoic_pelvis_and_calyces%2C_along_with_cortical_atrophy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1006,
+   741
+  ],
+  "servedWidth": 1006,
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "author": "Kristoffer Lindskov Hansen, Michael Bachmann Nielsen and Caroline Ewertsen",
+  "credit": "(2015). \"Ultrasonography of the Kidney: A Pictorial Review\". Diagnostics 6 (1): 2. DOI:10.3390/diagnostics6010002. ISSN 2075-4418. (CC-BY 4.0)",
+  "description": "Hydronephrosis with dilated anechoic pelvis and calyces, along with cortical atrophy. The width of a calyx is measured on the US image in the longitudinal scan plane, and illustrated by ‘+’ and a dashed line. For context, see en:Renal ultrasonography",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "usa-05",
+  "file": "assets/radiology/ultrasound/abdomen/usa-05.jpg",
+  "title": "File:Ultrasonography of abdominal aortic aneurysm in axial plane.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Ultrasonography_of_abdominal_aortic_aneurysm_in_axial_plane.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ultrasonography_of_abdominal_aortic_aneurysm_in_axial_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   472,
+   551
+  ],
+  "servedWidth": 472,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
+  "credit": "Own work",
+  "description": "Abdominal ultrasonography of a 78 year old woman in the axial plane, showing an abdominal aortic aneurysm. Sagittal plane With anteroposterior measure (dashed red line) and maximal diameter (dotted yellow line) Axial plane With anteroposterior measure (dashed red line) Iliac arteries in the same case Annotated, measuring 17 mm on each side",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "ctb-05",
+  "file": "assets/radiology/ct/brain/ctb-05.jpg",
+  "title": "File:Right MCA and PCA territories infarct.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Right_MCA_and_PCA_territories_infarct.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Right_MCA_and_PCA_territories_infarct.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   512,
+   512
+  ],
+  "servedWidth": 512,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Cerevisae",
+  "credit": "Own work",
+  "description": "Right middle cerebral artery (MCA) and posterior cerebral artery (PCA) territories infarcts",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "uso-01",
+  "file": "assets/radiology/ultrasound/other/uso-01.jpg",
+  "title": "File:Thyroid ultrasound 110302081524 0819480.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Thyroid_ultrasound_110302081524_0819480.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Thyroid_ultrasound_110302081524_0819480.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   800,
+   600
+  ],
+  "servedWidth": 800,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Nevit Dilmen (talk)",
+  "credit": "Own work",
+  "description": "Ultrasound image of thyroid nodule",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "uso-02",
+  "file": "assets/radiology/ultrasound/other/uso-02.png",
+  "title": "File:Apical 4 chamber view.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Apical_4_chamber_view.png",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Apical_4_chamber_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   400,
+   347
+  ],
+  "servedWidth": 400,
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "author": "Patrick J. Lynch and C. Carl Jaffe",
+  "credit": "http://www.yale.edu/imaging/echo_atlas/views/four_chamber.html",
+  "description": "Apical four chamber view of heart",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "uso-03",
+  "file": "assets/radiology/ultrasound/other/uso-03.jpg",
+  "title": "File:Biparietal diameter.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Biparietal_diameter.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Biparietal_diameter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   272,
+   220
+  ],
+  "servedWidth": 272,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström. When using this image in external works, it may be cited as: Häggström, Mikael (2014). \"Medical gallery of Mikael Häggström 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.008. ISSN 2002-4436. Public Domain. or By Mikael Häggström, used with permission.",
+  "credit": "Own work",
+  "description": "Biparietal diameter measured in the horizontal plane of the head of a fetus, in this case measured at 13.9 mm, corresponding to a gestational age of 10 weeks and 2 days.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "uso-04",
+  "file": "assets/radiology/ultrasound/other/uso-04.jpg",
+  "title": "File:Left testicular seminoma, hipoecoic nodule, ultrasound image.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Left_testicular_seminoma,_hipoecoic_nodule,_ultrasound_image.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Left_testicular_seminoma%2C_hipoecoic_nodule%2C_ultrasound_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   895,
+   658
+  ],
+  "servedWidth": 895,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Jmarchn",
+  "credit": "Own work",
+  "description": "Left testicular seminoma, hypoechoic nodule, ultrasound image",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "uso-05",
+  "file": "assets/radiology/ultrasound/other/uso-05.png",
+  "title": "File:Ultrasound of testicular cysts.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_testicular_cysts.png",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ultrasound_of_testicular_cysts.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   856,
+   686
+  ],
+  "servedWidth": 856,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Jmarchn",
+  "credit": "Own work",
+  "description": "Ultrasound image of two testicular cysts (6 and 4mm) in the right testicle. Man of 52 years old. Also, hydrocele.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cxr-10",
+  "file": "assets/radiology/xray/chest/cxr-10.jpg",
+  "title": "File:Chest X-ray of right upper to mid zone lung cavity with air fluid level.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_of_right_upper_to_mid_zone_lung_cavity_with_air_fluid_level.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Chest_X-ray_of_right_upper_to_mid_zone_lung_cavity_with_air_fluid_level.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   3456,
+   3923
+  ],
+  "servedWidth": 1600,
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Cerevisae",
+  "credit": "Own work",
+  "description": "Chest X-ray of right upper to mid zone lung cavity with air fluid level. There are also air space and nodular opacities at the bilateral lung fields with obliteration of right heart border. Conditions that can cause such lung cavity presentation could be pneumonia or pulmonary tuberculosis.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cta-03",
+  "file": "assets/radiology/ct/abdomen/cta-03.jpg",
+  "title": "File:Non-contrast CT of multiple bilateral renal calculi.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Non-contrast_CT_of_multiple_bilateral_renal_calculi.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Non-contrast_CT_of_multiple_bilateral_renal_calculi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   1085,
+   499
+  ],
+  "servedWidth": 1085,
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "author": "Kristie Guite, Louis Hinshaw and Fred Lee",
+  "credit": "Dongqing Wang (2013) Selected Topics on Computed Tomography ISBN: 9789535111023. License: CC-BY-3.0. Chapter 1: \"Computed Tomography in Abdominal Imaging: How to Gain Maximum Diagnostic Information at the Lowest Radiation Dose\" by Kristie Guite, Louis Hinshaw and Fred Lee. DOI: 10.5772/55903",
+  "description": "For context, see en:Computed tomography of the abdomen and pelvis.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "mrs-05",
+  "file": "assets/radiology/mri/spine/mrs-05.jpg",
+  "title": "File:Cervical Spine MRI showing degenerative changes.jpg",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Cervical_Spine_MRI_showing_degenerative_changes.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Cervical_Spine_MRI_showing_degenerative_changes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   960,
+   892
+  ],
+  "servedWidth": 960,
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Stillwaterising",
+  "credit": "Own work",
+  "description": "T1 weighted sagittal cervical spine MRI showing degenerative disc disease, osteophytes, and osteoarthritis of C5-C6. Loss of signal along airway (shadow) may be due to the use of a phased array coil used for signal enhancement.",
+  "attributionRequired": true,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cta-01",
+  "file": "assets/radiology/ct/abdomen/cta-01.png",
+  "title": "File:CT of a normal abdomen and pelvis, axial plane 42.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_axial_plane_42.png",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/CT_of_a_normal_abdomen_and_pelvis%2C_axial_plane_42.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   786,
+   346
+  ],
+  "servedWidth": 786,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work",
+  "description": "edit Computed tomography of the abdomen and pelvis, performed as a contrast CT, here presented in the axial plane with 3 mm slice thickness. It shows normal anatomy, with no injuries. The subject is a 21 year old male who had blunt trauma to the upper abdomen during motocross.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ },
+ {
+  "id": "cta-02",
+  "file": "assets/radiology/ct/abdomen/cta-02.png",
+  "title": "File:CT of a normal abdomen and pelvis, axial plane 50.png",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_axial_plane_50.png",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/CT_of_a_normal_abdomen_and_pelvis%2C_axial_plane_50.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "originalSize": [
+   786,
+   346
+  ],
+  "servedWidth": 786,
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.",
+  "credit": "Own work",
+  "description": "edit Computed tomography of the abdomen and pelvis, performed as a contrast CT, here presented in the axial plane with 3 mm slice thickness. It shows normal anatomy, with no injuries. The subject is a 21 year old male who had blunt trauma to the upper abdomen during motocross.",
+  "attributionRequired": false,
+  "checkedAt": "2026-12-10"
+ }
+]
